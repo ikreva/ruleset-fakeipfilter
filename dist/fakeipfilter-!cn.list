@@ -245,6 +245,7 @@ DOMAIN-SUFFIX,opentor.org
 DOMAIN-SUFFIX,opentracker.acgnx.com
 DOMAIN-SUFFIX,opentracker.acgnx.se
 DOMAIN-SUFFIX,opentracker.io
+DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
 DOMAIN-SUFFIX,oscar.reyesleon.xyz
 DOMAIN-SUFFIX,p2p.0g.cx
@@ -587,6 +588,7 @@ DOMAIN-SUFFIX,yolo.liberbear.com
 DOMAIN-SUFFIX,yuwabits.net
 DOMAIN-SUFFIX,z.paranoid.agency
 DOMAIN-SUFFIX,zapto.org
+DOMAIN-SUFFIX,zer0day.ch
 DOMAIN-SUFFIX,zone-torrent.net
 DOMAIN-SUFFIX,zupix.online
 DOMAIN-REGEX,^(.+\.)?stun\.[^.]+\.[^.]+(\.[^.]+(\.[^.]+(\.[^.]+)?)?)?$
